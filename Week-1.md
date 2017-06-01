@@ -1,0 +1,1 @@
+AIM:To add basic datastructures need by every principal and some unique to ether principal along with the functions provided over the XIA-wiki page.(https://github.com/AltraMayor/XIA-for-Linux/wiki/How-to-write-a-principal)
